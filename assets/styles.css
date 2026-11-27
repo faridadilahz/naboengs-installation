@@ -1,59 +1,67 @@
-@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap");
 
-html {
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
   scroll-behavior: smooth;
-  scrollbar-width: thin;
-  scrollbar-color: #2EA98F #f5f5f5;
+  scrollbar-color: #2ea98f #f5f5f5;
+}
+
+.lock-screen {
+  height: 100vh;
+  height: 100dvh;
 }
 
 :root {
   --bs-body-font-family: "M PLUS Rounded 1c", sans-serif;
-  --bs-primary: #2EA98F;
-  --bs-primary-border-color: #2EA98F;
+  --bs-primary: #2ea98f;
+  --bs-primary-border-color: #2ea98f;
   --bs-primary-rgb: 46, 196, 143;
-  --bs-link-color: #2EA98F;
-  --bs-navbar-brand-color: #2EA98F;
-  --bs-nav-pills-link-active-bg: #2EA98F;
+  --bs-link-color: #2ea98f;
+  --bs-navbar-brand-color: #2ea98f;
+  --bs-nav-pills-link-active-bg: #2ea98f;
 }
 
 .btn-primary {
   --bs-btn-color: #fff;
-  --bs-btn-bg: #2EA98F;
-  --bs-btn-border-color: #2EA98F;
+  --bs-btn-bg: #2ea98f;
+  --bs-btn-border-color: #2ea98f;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #3EB098;
-  --bs-btn-hover-border-color: #3EB098;
+  --bs-btn-hover-bg: #3eb098;
+  --bs-btn-hover-border-color: #3eb098;
   --bs-btn-focus-shadow-rgb: 46, 196, 143;
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: #1f8e66;
   --bs-btn-active-border-color: #1f8e66;
   --bs-btn-disabled-color: #fff;
-  --bs-btn-disabled-bg: #2EA98F;
-  --bs-btn-disabled-border-color: #2EA98F;
+  --bs-btn-disabled-bg: #2ea98f;
+  --bs-btn-disabled-border-color: #2ea98f;
 }
 
 .btn-outline-primary {
-  --bs-btn-color: #2EA98F;
-  --bs-btn-border-color: #2EA98F;
+  --bs-btn-color: #2ea98f;
+  --bs-btn-border-color: #2ea98f;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #2EA98F;
-  --bs-btn-hover-border-color: #2EA98F;
+  --bs-btn-hover-bg: #2ea98f;
+  --bs-btn-hover-border-color: #2ea98f;
   --bs-btn-focus-shadow-rgb: 46, 196, 143;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #2EA98F;
-  --bs-btn-active-border-color: #2EA98F;
-  --bs-btn-disabled-color: #2EA98F;
+  --bs-btn-active-bg: #2ea98f;
+  --bs-btn-active-border-color: #2ea98f;
+  --bs-btn-disabled-color: #2ea98f;
   --bs-btn-disabled-bg: transparent;
-  --bs-btn-disabled-border-color: #2EA98F;
+  --bs-btn-disabled-border-color: #2ea98f;
 }
 
 ::-moz-selection {
-  background-color: #2EA98F;
+  background-color: #2ea98f;
   color: #fff;
 }
 
 ::selection {
-  background-color: #2EA98F;
+  background-color: #2ea98f;
   color: #fff;
 }
 
@@ -67,10 +75,18 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2EA98F;
+  background: #2ea98f;
   border-radius: 20px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3EB098;
+  background: #3eb098;
+}
+.hover-underline {
+  text-decoration: none;
+}
+
+.hover-underline:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
