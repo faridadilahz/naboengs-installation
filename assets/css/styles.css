@@ -56,11 +56,6 @@ body {
   --bs-btn-disabled-color: #fff;
   --bs-btn-disabled-bg: #1d1d1f;
   --bs-btn-disabled-border-color: #1d1d1f;
-  transition: box-shadow 0.3s ease-out;
-}
-
-.btn-dark:hover {
-  box-shadow: inset 0 0 0 0.5px #1d1d1f;
 }
 
 .btn-outline-primary {
@@ -76,7 +71,7 @@ body {
   --bs-btn-disabled-color: #2ea98f;
   --bs-btn-disabled-bg: transparent;
   --bs-btn-disabled-border-color: #2ea98f;
-  transition: box-shadow 0.3s ease-out;
+  transition: box-shadow 0.1s ease-out;
 }
 
 .btn-outline-primary:hover {
