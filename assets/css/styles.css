@@ -76,8 +76,8 @@ body {
   --bs-btn-hover-bg: rgba(46, 169, 142, 0.025);
   --bs-btn-hover-border-color: #2ea98f;
   --bs-btn-focus-shadow-rgb: 46, 196, 143;
-  --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #2ea98f;
+  --bs-btn-active-color: #2ea98f;
+  --bs-btn-active-bg: rgba(46, 169, 142, 0.075);
   --bs-btn-active-border-color: #2ea98f;
   --bs-btn-disabled-color: #2ea98f;
   --bs-btn-disabled-bg: transparent;
