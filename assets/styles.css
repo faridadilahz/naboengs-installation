@@ -18,7 +18,7 @@ html, body {
   --bs-body-font-family: "M PLUS Rounded 1c", sans-serif;
   --bs-primary: #2ea98f;
   --bs-primary-border-color: #2ea98f;
-  --bs-primary-rgb: 46, 196, 143;
+  --bs-primary-rgb: 46, 169, 143;
   --bs-link-color: #2ea98f;
   --bs-navbar-brand-color: #2ea98f;
   --bs-nav-pills-link-active-bg: #2ea98f;
@@ -53,6 +53,11 @@ html, body {
   --bs-btn-disabled-color: #2ea98f;
   --bs-btn-disabled-bg: transparent;
   --bs-btn-disabled-border-color: #2ea98f;
+}
+
+.text-primary {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity)) !important;
 }
 
 ::-moz-selection {
